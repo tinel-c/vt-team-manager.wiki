@@ -23,3 +23,6 @@ app.get("/", (req, res) => {
               i.ni.ni-tv-2.text-primary
               span.nav-link-text Dashboard
 ```
+## Authentification with cookies
+
+[Authentification guide](https://www.digitalocean.com/community/tutorials/nodejs-jwt-expressjs)
