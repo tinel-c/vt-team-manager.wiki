@@ -26,3 +26,4 @@ app.get("/", (req, res) => {
 ## Authentification with cookies
 
 [Authentification guide](https://www.digitalocean.com/community/tutorials/nodejs-jwt-expressjs)
+[Cookie authentification guide](https://medium.com/@keikaavousi/nodejs-authentication-with-jwt-and-cookies-3fb1c8c739ba)
